@@ -128,4 +128,4 @@ Os testes cobrem:
 - Em produção, troque `api.security.token.secret` por uma variável de ambiente.
 - Ajuste CORS se for consumir via front-end.
 
-Boa entrega 🚀
+
